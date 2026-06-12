@@ -3,18 +3,11 @@ title: "Teaching experience 2"
 collection: teaching
 type: "Workshop"
 permalink: /teaching/2015-spring-teaching-1
-venue: "University 1, Department"
-date: 2015-01-01
-location: "City, Country"
+venue: "Sun Yat-sen University, School of Computer Science and Engineering"
+date: 2026-01-01
+location: "Guangzhou, China"
 ---
 
-This is a description of a teaching experience. You can use markdown like any other post.
+Course description coming soon.
 
-Heading 1
-======
-
-Heading 2
-======
-
-Heading 3
-======
+<!-- Use this format to describe teaching experiences. You can use markdown like any other post. -->
