@@ -23,7 +23,7 @@ Research Interests
 
 News
 ======
-- **2026**: Joining Sun Yat-sen University as an Associate Professor.
+- **year**: Joining Sun Yat-sen University as an Associate Professor.
 - More updates coming soon...
 
 <!--
